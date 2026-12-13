@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cewlandscape.com/sitemap.xml
